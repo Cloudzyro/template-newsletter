@@ -16,7 +16,7 @@ None of: gradients, glows, gradient text, emoji, uppercase tracked labels, pill 
 
 ## Direction
 
-- Product: the website for a free weekly letter about streets and transit, where people subscribe, read past issues and book sponsorships
+- Product: the website for a free weekly letter about streets and buses, where people subscribe, read past issues and book sponsorships
 - Character: patient, specific, quietly civic
 - World: bus timetables, route maps and stop signs, the paper of a printed schedule
 - Moments: the archive as a transit line with each issue a stop (the latest filled in the route green), and long serif reading pages
@@ -34,3 +34,5 @@ None of: gradients, glows, gradient text, emoji, uppercase tracked labels, pill 
 
 - screenshot-2: An issue page (No. 2, Eleven minutes on Alder Street)
 - screenshot-3: The archive, issues by month on the route line
+
+UK rewrite (17 December 2026): set in Calderton, a fictional English city; combined authority, councillors, pavements, dropped kerbs, pounds and metres; sponsor rates in pounds; en-GB dates.

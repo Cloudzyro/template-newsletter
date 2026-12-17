@@ -16,6 +16,6 @@ export async function GET(context: APIContext) {
       link: `/issues/${issue.id}/`,
       content: issue.rendered?.html,
     })),
-    customData: "<language>en-us</language>",
+    customData: "<language>en-gb</language>",
   });
 }

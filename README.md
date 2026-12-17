@@ -9,7 +9,7 @@ A home for a newsletter: a subscribe form, an archive of past issues with a page
 ## What's included
 
 - Home page with the subscribe form, the latest issue and the four before it
-- Issue archive grouped by month, drawn as a transit line with each issue as a stop
+- Issue archive grouped by month, drawn as a bus route with each issue as a stop
 - A page per issue from Markdown, with reading time, an optional sponsor note placed after the first section, the subscribe form and links to the previous and next issue
 - About the writer, and a sponsor page with audience figures, slots and rates, and past sponsors (all marked as sample)
 - Subscribe form that posts to your newsletter provider or form service, or offers an email link when none is set
@@ -33,7 +33,7 @@ pnpm preview    # serve the built site
 - **Everything else the reader sees:** `src/data/site.ts` (name, home text, the writer's bio, subscribe wording, sponsor rates and audience). The audience figures, rates and past sponsors are sample data: replace them with your own.
 - **Subscribe form:** set `PUBLIC_FORM_ENDPOINT` to the address your newsletter provider or form service gives you (Buttondown, Formspree, Basin, a Supabase function or similar). The form posts one field, `email`. Without it, the form shows a note and an email link so readers can still sign up.
 - **Your address on the web:** set `SITE_URL` (or edit the fallback in `astro.config.mjs`) so the sitemap, RSS feed and social cards use absolute links.
-- **Colors and fonts:** the variables at the top of `src/styles/global.css`. The route color is `--accent`.
+- **Colours and fonts:** the variables at the top of `src/styles/global.css`. The route colour is `--accent`.
 - **Social card and icon:** replace `public/og.png` (1200x630) and `public/favicon.svg`.
 
 Copy `.env.example` to `.env` for local work. Both variables are optional and read at build time.
